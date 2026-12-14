@@ -5,6 +5,7 @@ Research gathered 2026-10-18 for a reference doc on primitives, scaling tiers, a
 ## Layout
 - `reports/` — final report from each research subagent (markdown, sourced)
 - `agent-swarm-reference.md` — the synthesis doc
+- `agent-autonomy-pyramid.md` — hierarchy of what an agent needs to be trusted with more autonomy
 - `build-plan.md`, `prep-swarm-spec.md`, `prompts/` — follow-on build plan and spec
 - `scratch/` — working issues and cost scripts
 - `data/openrouter/` — raw OpenRouter API pulls (models, endpoints, providers)
